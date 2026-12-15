@@ -5,7 +5,7 @@
 An endless straight speed-test track for GTA V **Story Mode**, built as a ScriptHookVDotNet 3 script.
 Eine endlose, gerade Geschwindigkeits-Teststrecke für den **Story-Modus** von GTA V. [Deutsch ↓](#deutsch)
 
-**Version 1.0** · Single player only, not for GTA Online. · **[Download (Releases)](../../releases/latest)**
+**Version 1.0** · Single player only, not for GTA Online. · **[⬇ Download v1.0 (ZIP)](https://github.com/HxnnxsAI/gta5-endless-speedtrack/raw/main/download/EndlessSpeedTrack_v1.0.zip)**
 
 ---
 
