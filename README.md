@@ -1,6 +1,6 @@
 # Endless Speed Track (GTA V)
 
-![Endless Speed Track](images/banner.png)
+![Endless Speed Track](images/banner.jpg)
 
 An endless straight speed-test track for GTA V **Story Mode**, built as a ScriptHookVDotNet 3 script.
 Eine endlose, gerade Geschwindigkeits-Teststrecke für den **Story-Modus** von GTA V. [Deutsch ↓](#deutsch)
